@@ -7,16 +7,25 @@
 
 <br>
 
-### Oi, eu sou o Landiel 👋
+<h2 align="center">Oi, eu sou o Landiel 👋</h2>
 
-Sou desenvolvedor **back-end** em São Luís (MA). Trabalho principalmente com **Java e Spring Boot**, e também com **Node.js e TypeScript**. Me interessa o que acontece por trás de cada requisição, do desenho das regras à infraestrutura que as executa.
+<p align="center">
+  Sou desenvolvedor <b>back-end</b> em São Luís (MA). Trabalho principalmente com <b>Java e Spring Boot</b>, e também com <b>Node.js e TypeScript</b>.
+  Me interessa o que acontece por trás de cada requisição, do desenho das regras à infraestrutura que as executa.
+</p>
 
-- 💼 Estagiário de desenvolvimento de software na **JusMed**, com APIs, automações e integrações com bancos de dados
-- 🎓 Estudante de **Engenharia de Software** na UNDB
-- 🤖 No open source, construo ferramentas para **agentes de IA** com o protocolo **MCP**
-- 🐧 Além do código, exploro **Linux, redes e observabilidade**
+<p align="center">
+  💼 Estagiário de desenvolvimento de software na <b>JusMed</b><br>
+  🎓 Estudante de <b>Engenharia de Software</b> na UNDB<br>
+  🤖 No open source, construo ferramentas para <b>agentes de IA</b> com o protocolo <b>MCP</b><br>
+  🐧 Além do código, exploro <b>Linux, redes e observabilidade</b>
+</p>
 
-**[landiel.com.br](https://landiel.com.br)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/landiel-durans/)** &nbsp;·&nbsp; **[E-mail](mailto:landielcosta@gmail.com)**
+<p align="center">
+  <a href="https://landiel.com.br"><img src="https://img.shields.io/badge/landiel.com.br-3153c8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDJhMTAgMTAgMCAxIDAgMCAyMCAxMCAxMCAwIDAgMCAwLTIwem02LjkgNmgtMi45YTE1LjYgMTUuNiAwIDAgMC0xLjQtMy42QTggOCAwIDAgMSAxOC45MDAgOHpNMTIgNGMuOCAxLjIwMCAxLjUwMCAyLjUwMCAxLjkwMCA0aC0zLjgwMGMuNC0xLjUwMCAxLjEwMC0yLjgwMCAxLjkwMC00ek00LjMwMCAxNGE4IDggMCAwIDEgMC00aDMuMzAwYTE2LjUwMCAxNi41MDAgMCAwIDAgMCA0SDQuMzAwem0uOCAySDhjLjMgMS4zMDAuOCAyLjUwMCAxLjQwMCAzLjYwMEE4IDggMCAwIDEgNS4xMDAgMTZ6TTggOEg1LjEwMGE4IDggMCAwIDEgNC4zMDAtMy42MDBDOC44MDAgNS41MDAgOC4zMDAgNi43MDAgOCA4em00IDEyYy0uOC0xLjIwMC0xLjUwMC0yLjUwMC0xLjkwMC00aDMuODAwYy0uNCAxLjUwMC0xLjEwMCAyLjgwMC0xLjkwMCA0em0yLjMwMC02SDkuNzAwYTE0LjcwMCAxNC43MDAgMCAwIDEgMC00aDQuNjAwYTE0LjcwMCAxNC43MDAgMCAwIDEgMCA0em0uMyA1LjYwMGMuNi0xLjEwMCAxLjEwMC0yLjMwMCAxLjQwMC0zLjYwMGgyLjkwMGE4IDggMCAwIDEtNC4zMDAgMy42MDB6bTEuODAwLTUuNjAwYTE2LjUwMCAxNi41MDAgMCAwIDAgMC00aDMuMzAwYTggOCAwIDAgMSAwIDRoLTMuMzAweiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="landiel.com.br" height="32"></a>
+  <a href="https://www.linkedin.com/in/landiel-durans/"><img src="https://img.shields.io/badge/LinkedIn-3153c8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjggMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyOHptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" height="32"></a>
+  <a href="mailto:landielcosta@gmail.com"><img src="https://img.shields.io/badge/E--mail-3153c8?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" height="32"></a>
+</p>
 
 <br>
 
@@ -96,51 +105,7 @@ Sou desenvolvedor **back-end** em São Luís (MA). Trabalho principalmente com *
 
 <br>
 
-## Projetos
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://landiel.com.br/projetos/velltric"><img src="assets/velltric.webp" width="100%" alt="Terminal com os comandos da CLI do Velltric"></a>
-      <h3>Velltric</h3>
-      <p>Sistema local-first com servidor MCP que observa interfaces web autorizadas, extrai blueprints e verifica a fidelidade visual. Open source, em desenvolvimento.</p>
-      <p><sub>TypeScript · Node.js · MCP · Playwright · SQLite</sub></p>
-      <p><a href="https://landiel.com.br/projetos/velltric">Arquitetura</a> · <a href="https://github.com/LandielDurans/velltric">Código</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://landiel.com.br/projetos/fuelfinder"><img src="assets/fuelfinder.webp" width="100%" alt="Mapa do FuelFinder com o preço do combustível em cada posto"></a>
-      <h3>FuelFinder</h3>
-      <p>Encontra postos próximos, compara preços de combustíveis e calcula a rota. Projeto em equipe na UNDB, em que cuidei do back-end e da persistência.</p>
-      <p><sub>Java · Spring Boot · PostgreSQL · PostGIS · Docker</sub></p>
-      <p><a href="https://landiel.com.br/projetos/fuelfinder">Arquitetura</a> · <a href="https://github.com/LandielDurans/POO-UNDB">Código</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://landiel.com.br/projetos/achados-e-perdidos"><img src="assets/achados-e-perdidos.webp" width="100%" alt="Tela de login do sistema de achados e perdidos da UNDB"></a>
-      <h3>Achados e Perdidos</h3>
-      <p>Registro de itens perdidos no campus, com foto, busca, pedido de posse com provas e entrega com termo e protocolo.</p>
-      <p><sub>Node.js · TypeScript · Express · Prisma · PostgreSQL</sub></p>
-      <p><a href="https://landiel.com.br/projetos/achados-e-perdidos">Arquitetura</a> · <a href="https://github.com/LandielDurans/lost-and-found-UNDB">Código</a></p>
-    </td>
-  </tr>
-</table>
-
-**Também por aqui**
-
-- [**Roadmap TI**](https://github.com/LandielDurans/roadmap-ti): roadmap interativo para aprender eletrônica, firmware, Linux embarcado e IA na borda. Next.js, React e Tailwind CSS.
-- [**Conecta Educação SLZ**](https://github.com/LandielDurans/hackhaton-undb): protótipo de diagnóstico educacional e planejamento pedagógico para a rede municipal, feito em equipe no Hackathon São Luís do Futuro. Spring Boot e Next.js.
-
-<br>
-
-## Como eu construo
-
-- **Regras de negócio isoladas do framework.** Arquitetura hexagonal e monólito modular, com módulos que conversam por contratos explícitos.
-- **Segurança desde o início.** JWT com sessões revogáveis, refresh token com detecção de reuso, controle de acesso por perfil e minimização de dados.
-- **Consistência no banco.** Transações atômicas, outbox para e-mails, migrações versionadas e consultas geoespaciais com índice.
-- **Testes contra o banco de verdade.** Integração com PostgreSQL real, não com um substituto em memória.
-
-<br>
-
-<p align="center">
-  <b>Boas ideias precisam de boa engenharia.</b><br>
-  <a href="https://landiel.com.br/contato">Vamos conversar ↗</a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LandielDurans/LandielDurans/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/LandielDurans/LandielDurans/output/snake-light.svg" width="100%" alt="Cobrinha comendo os commits do gráfico de contribuições">
+</picture>
